@@ -1,0 +1,4 @@
+{
+  "name": "gitpod-repo",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu"
+}
